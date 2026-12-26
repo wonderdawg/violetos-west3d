@@ -1,0 +1,1 @@
+{"name": "Paint Test", "id": "kit-paint-qa", "paint": true, "sources": ["scene.c"], "passes": ["passes.c"], "host": ["test.c"]}

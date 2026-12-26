@@ -1,0 +1,1 @@
+enum { R_FRAME, R_TEXTURE, R_COUNT };

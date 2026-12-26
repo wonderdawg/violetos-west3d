@@ -1,0 +1,272 @@
+{
+ "plate": {
+  "file": "veil.webp",
+  "w": 1140,
+  "h": 2400,
+  "sha256": "46633d9fe7fa96a0926627a747e57afecf0a2d6068d909b316ec889b4adcf607"
+ },
+ "ridgePlate": {
+  "file": "ridge.webp",
+  "w": 1140,
+  "h": 2400,
+  "sha256": "a723e3476de5bdce97af322ddc4ab9470cec23d254c7ab54ad7f6f3322e6084b"
+ },
+ "buttons": {
+  "file": "buttons.webp",
+  "w": 960,
+  "h": 920,
+  "sha256": "ab6c79fc23e1a4eb2c635f2afa187302454d705f9b3454c2c81f8c8a28de3823"
+ },
+ "mark": {
+  "file": "lettering.js",
+  "w": 1100,
+  "h": 810,
+  "sha256": "4df83e64a03949eda4bea4905d671300d035ef287b78315fb09cb045e50e38e4"
+ },
+ "marktime": {
+  "file": "lettering.js",
+  "w": 1100,
+  "h": 810,
+  "sha256": "dc05ea78ff2a8cec8050558cb5f53a4e8aa393bd955c820dd8818fbcb40e8bf6"
+ },
+ "glyph68": {
+  "file": "lettering.js",
+  "w": 186,
+  "h": 722,
+  "sha256": "4a0493d0663d214026e2d9a426aa5671f1899e4041478ec0ffcc0ef424c897a4"
+ },
+ "glyph69": {
+  "file": "lettering.js",
+  "w": 125,
+  "h": 313,
+  "sha256": "22efb778c7cb872e994db2baab40ca67083f7f9d24e287ad626fcaec8030e207"
+ },
+ "glyph65": {
+  "file": "lettering.js",
+  "w": 124,
+  "h": 400,
+  "sha256": "c5b3f03b8be85967bfa90159d66225c1f61f0c533a874b6eed62791af46ebfbc"
+ },
+ "glyph87": {
+  "file": "lettering.js",
+  "w": 221,
+  "h": 783,
+  "sha256": "b9afb7c58cb469db582e19c786fdc9fa54c795aa93899369d3e1114f3b9372de"
+ },
+ "glyph83": {
+  "file": "lettering.js",
+  "w": 142,
+  "h": 357,
+  "sha256": "ec715582a47a64ab8f6f7efd233947e7515f0b97f5ddce660e4b6e7e7c3bb3aa"
+ },
+ "glyph84": {
+  "file": "lettering.js",
+  "w": 217,
+  "h": 530,
+  "sha256": "3b763fa7614b532a044e02ae48296c93d62928bc48b96de022dfa472ddca26ed"
+ },
+ "glyph48": {
+  "file": "lettering.js",
+  "w": 147,
+  "h": 356,
+  "sha256": "38bc36e8f4aad7310d3f0eb6306f353373922d84121d03c0cf7d38e75ca0a71f"
+ },
+ "glyph49": {
+  "file": "lettering.js",
+  "w": 99,
+  "h": 356,
+  "sha256": "6ece4262b049d524bcf37e99ae0f2f4cff3ff6e5feb9c1bcabb4ce9483059a6b"
+ },
+ "glyph50": {
+  "file": "lettering.js",
+  "w": 158,
+  "h": 356,
+  "sha256": "8074cb3a5e816339a5002b95c6e60a499c53c13f5f1c9c4c736ae9c5f2356b55"
+ },
+ "glyph51": {
+  "file": "lettering.js",
+  "w": 152,
+  "h": 356,
+  "sha256": "10b4a98ded90e4e7e767e769b65ab734e0393b616722bb701aa015a1d1853896"
+ },
+ "glyph52": {
+  "file": "lettering.js",
+  "w": 173,
+  "h": 356,
+  "sha256": "fd221ff964041a58ac1a1283bca124111a2ea522c4a09fbd6909c33cc377c47a"
+ },
+ "glyph53": {
+  "file": "lettering.js",
+  "w": 164,
+  "h": 356,
+  "sha256": "251acc09db41a838f9e3990414ad79474b1dbd5fa3a35c0fd91da4222d7ab91d"
+ },
+ "glyph54": {
+  "file": "lettering.js",
+  "w": 149,
+  "h": 356,
+  "sha256": "9c0f2eeaffcbcf7044ad929cd56df3600235240d463a477fc5c96ef6e0ad18d4"
+ },
+ "glyph55": {
+  "file": "lettering.js",
+  "w": 154,
+  "h": 356,
+  "sha256": "0de79726802b1d696f9e2878ea767655dcccc814e4ff23e2f58daf02390462e2"
+ },
+ "glyph56": {
+  "file": "lettering.js",
+  "w": 149,
+  "h": 356,
+  "sha256": "6c2561cc1b3ea748318775cf1c6c4158e28195157b907e1126857d70b8e2e6ef"
+ },
+ "glyph57": {
+  "file": "lettering.js",
+  "w": 151,
+  "h": 356,
+  "sha256": "9250d14a994ed85cf01ed3138e473d4f7e00623dfd54bd29cda272f809f4f103"
+ },
+ "glyph66": {
+  "file": "lettering.js",
+  "w": 159,
+  "h": 356,
+  "sha256": "34fd519790ace51c83a3c3ac52f0eac1ce3a368141cd02254f0ed50b8a629a42"
+ },
+ "glyph67": {
+  "file": "lettering.js",
+  "w": 146,
+  "h": 356,
+  "sha256": "616b20ffe8ae074b4e27346ff967668b39562bd22bc9c5bd1a0b6a956e5b3e11"
+ },
+ "glyph70": {
+  "file": "lettering.js",
+  "w": 158,
+  "h": 356,
+  "sha256": "bffcbc3e186ac850f0fe70f55d19a5370aba9a8aa4887df9e1512db638d7cb7d"
+ },
+ "glyph71": {
+  "file": "lettering.js",
+  "w": 150,
+  "h": 356,
+  "sha256": "d1598faaad6f4bea2446016c14f918c874eb8cd24ee82e492183c9c1fa568631"
+ },
+ "glyph72": {
+  "file": "lettering.js",
+  "w": 164,
+  "h": 356,
+  "sha256": "5c3cd7d0c2ad1e19a5e1ba888a733d55770b34d25aceca8f005f9df8b653c9e4"
+ },
+ "glyph73": {
+  "file": "lettering.js",
+  "w": 45,
+  "h": 356,
+  "sha256": "b16b54a94eeed9bb4b9f430f1c5bdb3e586e381249d8d056a43e79bff832301e"
+ },
+ "glyph74": {
+  "file": "lettering.js",
+  "w": 139,
+  "h": 356,
+  "sha256": "1b8e69090061ca4a9ba2c91d7b952053f17067a3ec8dd0415b7b304d96f48f09"
+ },
+ "glyph75": {
+  "file": "lettering.js",
+  "w": 148,
+  "h": 356,
+  "sha256": "f9a4570aa0e30ab8d5a9f9ba6d36782bd9a0ae3b6aabc592a0e7e27ba9fd8248"
+ },
+ "glyph76": {
+  "file": "lettering.js",
+  "w": 144,
+  "h": 356,
+  "sha256": "515d128245ddbdb7ed264259a871e0e811bc441b0b010e6a251296a4c1272f86"
+ },
+ "glyph77": {
+  "file": "lettering.js",
+  "w": 170,
+  "h": 356,
+  "sha256": "0246869f83a19945dc1e69eb5a0dbfb309d4f29381122f5372dee5a6610eb837"
+ },
+ "glyph78": {
+  "file": "lettering.js",
+  "w": 141,
+  "h": 356,
+  "sha256": "380de0a3b3fd34dd391f112c7dc44d9fa979337a9e68432f5657e31c619d7749"
+ },
+ "glyph79": {
+  "file": "lettering.js",
+  "w": 156,
+  "h": 356,
+  "sha256": "d292952666e0343c87fb244d3d1acffd27d9cfb97f89f37713ebc9145f25def2"
+ },
+ "glyph80": {
+  "file": "lettering.js",
+  "w": 145,
+  "h": 356,
+  "sha256": "97408a83997e364e72a13f9da10cf11be4807d7e35e686ecb426118ebc2e5c80"
+ },
+ "glyph81": {
+  "file": "lettering.js",
+  "w": 159,
+  "h": 356,
+  "sha256": "19fe5b9370a7a0a8145b26dc08e3d0b815a81e4ce66eb07bee2b4dd86908aca7"
+ },
+ "glyph82": {
+  "file": "lettering.js",
+  "w": 147,
+  "h": 356,
+  "sha256": "955f019eb034c7166a76d4e11df7670c677bb7cced1147d03b4f95c8e32499f2"
+ },
+ "glyph85": {
+  "file": "lettering.js",
+  "w": 144,
+  "h": 356,
+  "sha256": "6b1dd5e63ea005f97e55aa968d5b2141d856fb88a1949c17ab595a6c8aed4c10"
+ },
+ "glyph86": {
+  "file": "lettering.js",
+  "w": 143,
+  "h": 356,
+  "sha256": "8c5f93bb403cafc1e19342c7d28fdf2685d46e78b6d90115457c513140799ffc"
+ },
+ "glyph88": {
+  "file": "lettering.js",
+  "w": 154,
+  "h": 356,
+  "sha256": "f298693407109500a8eb8bd9e09890bc7b26819c05c73aa79b9477210503dcb2"
+ },
+ "glyph89": {
+  "file": "lettering.js",
+  "w": 154,
+  "h": 356,
+  "sha256": "7823d34b859c08b9ca3c6e61d22e7e681159d04b23c52f06dd992a514ea13436"
+ },
+ "glyph90": {
+  "file": "lettering.js",
+  "w": 159,
+  "h": 356,
+  "sha256": "4a7b883f39be0fbe97c74645b5c5b40600f18124a02911d975bf07c49dc55122"
+ },
+ "glyph37": {
+  "file": "lettering.js",
+  "w": 173,
+  "h": 356,
+  "sha256": "ab90d3ace067a63c82465e76f3f2398c95a2a263b569e76dbed3a31c270f355a"
+ },
+ "glyph47": {
+  "file": "lettering.js",
+  "w": 120,
+  "h": 356,
+  "sha256": "ea477383db59e16b71e8389a0b7f4340c815e664c51df5205383fe1e4c0b884b"
+ },
+ "glyph45": {
+  "file": "lettering.js",
+  "w": 141,
+  "h": 356,
+  "sha256": "f76518d57b1ea957bff1777d56c43f063ee9ae8a7e95a7e517b8ec2dcaa245c8"
+ },
+ "glyph43": {
+  "file": "lettering.js",
+  "w": 163,
+  "h": 356,
+  "sha256": "d947562b51b9fe38f2389d15c103fb4cd83ea67b2828819f8c260ae876b83094"
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Dead West 3D",
+  "id": "west3d",
+  "paint": true,
+  "prepare": "prepare.py",
+  "large_arena": true,
+  "full_screen": true,
+  "warm_mb": 24,
+  "sources": ["regions.c"],
+  "passes": ["passes.c"],
+  "shaders": ["small.vert", "small.frag", "finish.vert", "finish.frag"],
+  "game": ["canvas.c", "sheets.c", "workers.c", "pixels.c", "quick.c", "sounds.c", "ahead.c", "heap.c", "host.c", "../game-kit/audio/wa.c", "../game-kit/audio/wa_js.c", "gen:blobs.c"],
+  "host": ["test.c", "../game-kit/audio/wa_out.c"],
+  "phone": ["app.c", "../game-kit/audio/wa_out.c", "gen:demo.c"],
+  "caps": ["caps: audio-out"],
+  "assets": ["gen:NOTICES.txt", "../game-kit/LICENSE-musl.txt", "../game-kit/LICENSE-rust.txt"],
+  "includes": ["gen:vendor/quickjs-2025-09-13", "gen:vendor/plutovg-1.2.0/include", "gen:vendor/zlib-1.3.1"],
+  "vendor": [
+    {"files": ["gen:west_*.c"], "flags": ["-w", "-ffp-contract=off", "-fno-strict-aliasing"]},
+    {"files": ["gen:quickjs.c", "gen:vendor/quickjs-2025-09-13/dtoa.c", "gen:vendor/quickjs-2025-09-13/cutils.c", "gen:vendor/quickjs-2025-09-13/libregexp.c", "gen:vendor/quickjs-2025-09-13/libunicode.c"], "flags": ["-w", "-D_GNU_SOURCE", "-DCONFIG_VERSION=\"2025-09-13\"", "-fwrapv"]},
+    {"files": ["gen:vendor/plutovg-1.2.0/source/plutovg-[!b]*.c", "gen:plutovg-blend.c"], "flags": ["-w", "-DPLUTOVG_BUILD", "-DPLUTOVG_BUILD_STATIC"]},
+    {"files": ["gen:vendor/zlib-1.3.1/adler32.c", "gen:vendor/zlib-1.3.1/crc32.c", "gen:vendor/zlib-1.3.1/inflate.c", "gen:vendor/zlib-1.3.1/inffast.c", "gen:vendor/zlib-1.3.1/inftrees.c", "gen:vendor/zlib-1.3.1/uncompr.c", "gen:vendor/zlib-1.3.1/zutil.c"], "flags": ["-w", "-DZ_HAVE_UNISTD_H"]}
+  ]
+}

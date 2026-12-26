@@ -1,0 +1,21 @@
+{
+  "profile": "RC5 pinned public recording, unchanged",
+  "program_bytes": 246176,
+  "program_sha256": "3123f7607005e6ce9665d8abef6a2a698b90637394d398205978aaea84641b1e",
+  "limit_bytes": 262144,
+  "arena_bytes": 35487744,
+  "shader_memory_bytes": 262144,
+  "command_buffers": [
+    16376,
+    11736
+  ],
+  "recordings": 6,
+  "visibility_stream": [
+    344064
+  ],
+  "recorder_sha256": "fe691e3e68ded7a5448318efa25f94c4e803e34239d45d2d55c9b3fe1e73ddef",
+  "driver_sha256": "5ceec535ee57fb4aacd48930e7c421cdb1ed2f4cbfd3ba10072de0b61d2c2117",
+  "fixed_sha256": "ac79393324d27e45664e2ca3ed6aed56a79e49f2c5d671eacfda71b55d20a6cd",
+  "verified_on_phone": false,
+  "large_visibility": false
+}

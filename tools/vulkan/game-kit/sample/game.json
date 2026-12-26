@@ -1,0 +1,9 @@
+{
+  "name": "Kit Sample",
+  "id": "kit-sample-qa",
+  "sources": ["game.c"],
+  "passes": ["passes.c"],
+  "shaders": ["full.vert", "sky.frag", "copy.frag", "scene.vert", "scene.frag"],
+  "host": ["test.c"],
+  "phone": ["app.c"]
+}
